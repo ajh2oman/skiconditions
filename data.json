@@ -11,7 +11,7 @@
   {"MOUNT ABRAM":{"closed":true}},
   {"PLEASANT MOUNTAIN":{"closed":true}},
   {"SADDLEBACK":{"closed":true}},
-  {"SUGARLOAF":{"closed":true}},
+  {"SUGARLOAF":{"trails":4,"lifts":2, "newsnow24": 0, "depth": - }},
   {"SUNDAY RIVER":{"trails":3,"lifts":1, "newsnow24": 0, "depth": - }},
   {"BERKSHIRE EAST":{"closed":true}},
   {"BLUE HILLS":{"closed":true}},
